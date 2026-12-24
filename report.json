@@ -1,0 +1,12 @@
+{
+    "total_lines": 3,
+    "total_words": 15,
+    "total_characters": 104,
+    "unique_words": 10,
+    "top_words": {
+        "is": 3,
+        "artificial": 2,
+        "intelligence": 2
+    },
+    "average_word_length": 5.8
+}
